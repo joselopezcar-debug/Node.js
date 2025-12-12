@@ -1,0 +1,6 @@
+<h2>Editar Artículo</h2>
+
+<form action="/articulos/editar/{{articulo._id}}" method="POST">
+    {{> articulos/form articulo=articulo }}
+    <button type="submit">Actualizar</button>
+</form>
